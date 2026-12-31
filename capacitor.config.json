@@ -1,6 +1,6 @@
 {
   "appId": "com.flotech.rejimyar",
   "appName": "رژیم‌یار",
-  "webDir": ".",
+  "webDir": "www",
   "bundledWebRuntime": false
 }
